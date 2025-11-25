@@ -1,0 +1,50 @@
+# 🌡️ Estação de Monitoramento Ambiental com Arduino
+
+Projeto desenvolvido para a disciplina de Desenvolvimento de Sistemas Embarcados, do curso de Análise e Desenvolvimento de Sistemas.
+
+## 👥 Integrantes da Equipe
+* *Fernando Ventura da Silva*
+* *Lucas Medeira*
+* *Jonathan Marcílio*
+
+## 🎯 Objetivo do Projeto
+O objetivo principal deste projeto é desenvolver um sistema embarcado de baixo custo para monitoramento ambiental automatizado. O sistema é capaz de:
+1.  Realizar a leitura contínua de **temperatura** e **umidade relativa do ar**.
+2.  Monitorar a **luminosidade** do ambiente.
+3.  Acionar atuadores visuais (LEDs) e sonoros (Buzzer) automaticamente com base em limites pré-estabelecidos (ex: alerta de calor excessivo ou iluminação noturna automática).
+
+## 🛠️ Lista de Elementos Utilizados
+
+Abaixo estão listados os componentes de hardware e o microcontrolador utilizados na montagem do circuito:
+
+| Componente | Quantidade | Função no Projeto |
+| :--- | :---: | :--- |
+| **Placa Arduino Uno R3** | 1 | Microcontrolador principal (processamento). |
+| **Sensor DHT11** | 1 | Leitura de temperatura e umidade. |
+| **Sensor LDR (5mm)** | 1 | Sensor de luminosidade (fotoresistor). |
+| **LED Difuso (Vermelho)** | 1 | Alerta visual de temperatura alta. |
+| **LED Difuso (Verde)** | 1 | Iluminação automática (luz noturna). |
+| **Buzzer Ativo (5V)** | 1 | Alerta sonoro de umidade alta. |
+| **Resistor 220Ω** | 2 | Proteção dos LEDs. |
+| **Resistor 10kΩ** | 1 | Pull-down para o sensor LDR. |
+| **Protoboard (400 furos)**| 1 | Base para montagem do circuito. |
+| **Jumpers (Macho-Macho)** | ~15 | Conexões elétricas. |
+
+## 💰 Custo Estimado do Projeto
+
+| Item | Valor Unitário (Médio) | Valor Total |
+| :--- | :---: | :---: |
+| Arduino Uno R3 + Cabo USB | R$ 55,00 | R$ 55,00 |
+| Sensor DHT11 | R$ 12,00 | R$ 12,00 |
+| Kit LEDs + Resistores + LDR | R$ 5,00 | R$ 5,00 |
+| Buzzer Ativo | R$ 4,00 | R$ 4,00 |
+| Protoboard + Jumpers | R$ 20,00 | R$ 20,00 |
+| **TOTAL ESTIMADO** | | **R$ 96,00** |
+
+---
+
+## 🚀 Como Executar
+1.  Monte o circuito conforme a lista de pinos no código.
+2.  Instale a biblioteca `DHT sensor library` na IDE do Arduino.
+3.  Carregue o arquivo `.ino` para a placa.
+4.  Abra o Monitor Serial (9600 baud) para visualizar as leituras.
